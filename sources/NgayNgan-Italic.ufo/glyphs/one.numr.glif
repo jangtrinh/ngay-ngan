@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.numr" format="2">
+  <advance width="220"/>
+  <outline>
+    <contour>
+      <point x="132" y="288" type="line"/>
+      <point x="201" y="288" type="line"/>
+      <point x="277" y="718" type="line"/>
+      <point x="217" y="718" type="line"/>
+      <point x="89" y="650" type="line"/>
+      <point x="73" y="564" type="line"/>
+      <point x="191" y="621" type="line"/>
+    </contour>
+  </outline>
+</glyph>

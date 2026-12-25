@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="questiondown.case" format="2">
+  <advance width="529"/>
+  <outline>
+    <contour>
+      <point x="459" y="140" type="line"/>
+      <point x="226" y="140" type="line" smooth="yes"/>
+      <point x="212" y="140"/>
+      <point x="204" y="150"/>
+      <point x="206" y="163" type="curve" smooth="yes"/>
+      <point x="220" y="240" type="line"/>
+      <point x="221" y="251"/>
+      <point x="229" y="257"/>
+      <point x="239" y="257" type="curve" smooth="yes"/>
+      <point x="375" y="257" type="line"/>
+      <point x="415" y="483" type="line"/>
+      <point x="235" y="483" type="line"/>
+      <point x="220" y="397" type="line"/>
+      <point x="164" y="397" type="line" smooth="yes"/>
+      <point x="103" y="397"/>
+      <point x="60" y="361"/>
+      <point x="49" y="300" type="curve" smooth="yes"/>
+      <point x="24" y="154" type="line" smooth="yes"/>
+      <point x="8" y="67"/>
+      <point x="64" y="0"/>
+      <point x="153" y="0" type="curve" smooth="yes"/>
+      <point x="435" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="458" y="718" type="line"/>
+      <point x="277" y="718" type="line"/>
+      <point x="245" y="539" type="line"/>
+      <point x="426" y="539" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+sources:
+  - NgayNgan.designspace
+  - NgayNgan-Italic.designspace
+axisOrder:
+  - wght
+  - ital
+familyName: "Ngay Ngan"
+buildOTF: false
+autohintTTF: false

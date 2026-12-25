@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhungarumlaut" format="2">
+  <advance width="762"/>
+  <unicode hex="0170"/>
+  <anchor x="381" y="898" name="top"/>
+  <anchor x="381" y="0" name="bottom"/>
+  <outline>
+    <component base="U"/>
+    <component base="uni030B" xOffset="669" yOffset="158"/>
+  </outline>
+</glyph>

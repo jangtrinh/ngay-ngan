@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part06" format="2">
+  <outline>
+    <contour>
+      <point x="268" y="1001" type="curve"/>
+      <point x="300" y="997" type="line"/>
+      <point x="304" y="1019"/>
+      <point x="324" y="1032"/>
+      <point x="351" y="1032" type="curve" smooth="yes"/>
+      <point x="380" y="1032"/>
+      <point x="399" y="1019"/>
+      <point x="399" y="999" type="curve" smooth="yes"/>
+      <point x="399" y="966"/>
+      <point x="339" y="972"/>
+      <point x="339" y="909" type="curve"/>
+      <point x="373" y="909" type="line"/>
+      <point x="373" y="960"/>
+      <point x="434" y="954"/>
+      <point x="434" y="999" type="curve" smooth="yes"/>
+      <point x="434" y="1036"/>
+      <point x="400" y="1061"/>
+      <point x="351" y="1061" type="curve" smooth="yes"/>
+      <point x="307" y="1061"/>
+      <point x="273" y="1038"/>
+    </contour>
+  </outline>
+</glyph>

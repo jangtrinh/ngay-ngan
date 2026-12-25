@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five.pnum" format="2">
+  <advance width="647"/>
+  <outline>
+    <contour>
+      <point x="151" y="718" type="line"/>
+      <point x="79" y="309" type="line"/>
+      <point x="375" y="309" type="line" smooth="yes"/>
+      <point x="389" y="309"/>
+      <point x="397" y="299"/>
+      <point x="395" y="285" type="curve" smooth="yes"/>
+      <point x="375" y="171" type="line" smooth="yes"/>
+      <point x="373" y="160"/>
+      <point x="366" y="154"/>
+      <point x="355" y="154" type="curve" smooth="yes"/>
+      <point x="29" y="154" type="line"/>
+      <point x="2" y="0" type="line"/>
+      <point x="432" y="0" type="line" smooth="yes"/>
+      <point x="505" y="0"/>
+      <point x="555" y="42"/>
+      <point x="568" y="114" type="curve" smooth="yes"/>
+      <point x="596" y="273" type="line" smooth="yes"/>
+      <point x="615" y="381"/>
+      <point x="546" y="463"/>
+      <point x="437" y="463" type="curve" smooth="yes"/>
+      <point x="309" y="463" type="line"/>
+      <point x="327" y="564" type="line"/>
+      <point x="626" y="564" type="line"/>
+      <point x="653" y="718" type="line"/>
+    </contour>
+  </outline>
+</glyph>

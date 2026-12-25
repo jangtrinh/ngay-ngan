@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backslash" format="2">
+  <advance width="531"/>
+  <unicode hex="005C"/>
+  <outline>
+    <contour>
+      <point x="432" y="-120" type="line"/>
+      <point x="290" y="776" type="line"/>
+      <point x="118" y="776" type="line"/>
+      <point x="260" y="-120" type="line"/>
+    </contour>
+  </outline>
+</glyph>

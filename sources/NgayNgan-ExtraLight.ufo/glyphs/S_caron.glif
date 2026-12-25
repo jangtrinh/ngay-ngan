@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Scaron" format="2">
+  <advance width="585"/>
+  <unicode hex="0160"/>
+  <anchor x="292" y="878" name="top"/>
+  <anchor x="292" y="0" name="bottom"/>
+  <outline>
+    <component base="S"/>
+    <component base="uni030C" xOffset="552" yOffset="158"/>
+  </outline>
+</glyph>

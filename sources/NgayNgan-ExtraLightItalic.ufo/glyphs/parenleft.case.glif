@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleft.case" format="2">
+  <advance width="247"/>
+  <outline>
+    <contour>
+      <point x="260" y="827" type="line"/>
+      <point x="169" y="688" type="line" smooth="yes"/>
+      <point x="136" y="637"/>
+      <point x="107" y="565"/>
+      <point x="97" y="506" type="curve" smooth="yes"/>
+      <point x="49" y="234" type="line" smooth="yes"/>
+      <point x="37" y="166"/>
+      <point x="42" y="76"/>
+      <point x="62" y="10" type="curve" smooth="yes"/>
+      <point x="98" y="-109" type="line"/>
+      <point x="144" y="-109" type="line"/>
+      <point x="108" y="7" type="line" smooth="yes"/>
+      <point x="87" y="73"/>
+      <point x="82" y="163"/>
+      <point x="94" y="231" type="curve" smooth="yes"/>
+      <point x="140" y="496" type="line" smooth="yes"/>
+      <point x="151" y="555"/>
+      <point x="179" y="627"/>
+      <point x="212" y="677" type="curve" smooth="yes"/>
+      <point x="312" y="827" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="igrave" format="2">
+  <advance width="194"/>
+  <unicode hex="00EC"/>
+  <anchor x="177" y="728" name="top"/>
+  <anchor x="49" y="0" name="bottom"/>
+  <outline>
+    <component base="dotlessi"/>
+    <component base="gravecomb" xOffset="331"/>
+  </outline>
+</glyph>

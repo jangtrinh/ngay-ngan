@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.pnum" format="2">
+  <advance width="458"/>
+  <outline>
+    <contour>
+      <point x="175" y="0" type="line"/>
+      <point x="334" y="0" type="line"/>
+      <point x="460" y="718" type="line"/>
+      <point x="313" y="718" type="line"/>
+      <point x="101" y="610" type="line"/>
+      <point x="69" y="428" type="line"/>
+      <point x="268" y="524" type="line"/>
+    </contour>
+  </outline>
+</glyph>

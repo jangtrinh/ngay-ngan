@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="NgayNgan-ThinItalic.ufo" name="NgayNgan-ThinItalic" familyname="Ngay Ngan" stylename="Thin Italic">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-ExtraLightItalic.ufo" name="NgayNgan-ExtraLightItalic" familyname="Ngay Ngan" stylename="ExtraLight Italic">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-LightItalic.ufo" name="NgayNgan-LightItalic" familyname="Ngay Ngan" stylename="Light Italic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-Italic.ufo" name="NgayNgan-Italic" familyname="Ngay Ngan" stylename="Italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-MediumItalic.ufo" name="NgayNgan-MediumItalic" familyname="Ngay Ngan" stylename="Medium Italic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-SemiBoldItalic.ufo" name="NgayNgan-SemiBoldItalic" familyname="Ngay Ngan" stylename="SemiBold Italic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-BoldItalic.ufo" name="NgayNgan-BoldItalic" familyname="Ngay Ngan" stylename="Bold Italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-ExtraBoldItalic.ufo" name="NgayNgan-ExtraBoldItalic" familyname="Ngay Ngan" stylename="ExtraBold Italic">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-BlackItalic.ufo" name="NgayNgan-BlackItalic" familyname="Ngay Ngan" stylename="Black Italic">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="NgayNgan-ThinItalic" familyname="Ngay Ngan" stylename="Thin Italic" filename="instances/NgayNgan-ThinItalic.ufo" postscriptfontname="NgayNgan-ThinItalic" stylemapfamilyname="Ngay Ngan Thin" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-ExtraLightItalic" familyname="Ngay Ngan" stylename="ExtraLight Italic" filename="instances/NgayNgan-ExtraLightItalic.ufo" postscriptfontname="NgayNgan-ExtraLightItalic" stylemapfamilyname="Ngay Ngan ExtraLight" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-LightItalic" familyname="Ngay Ngan" stylename="Light Italic" filename="instances/NgayNgan-LightItalic.ufo" postscriptfontname="NgayNgan-LightItalic" stylemapfamilyname="Ngay Ngan Light" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-Italic" familyname="Ngay Ngan" stylename="Italic" filename="instances/NgayNgan-Italic.ufo" postscriptfontname="NgayNgan-Italic" stylemapfamilyname="Ngay Ngan" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-MediumItalic" familyname="Ngay Ngan" stylename="Medium Italic" filename="instances/NgayNgan-MediumItalic.ufo" postscriptfontname="NgayNgan-MediumItalic" stylemapfamilyname="Ngay Ngan Medium" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-SemiBoldItalic" familyname="Ngay Ngan" stylename="SemiBold Italic" filename="instances/NgayNgan-SemiBoldItalic.ufo" postscriptfontname="NgayNgan-SemiBoldItalic" stylemapfamilyname="Ngay Ngan SemiBold" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-BoldItalic" familyname="Ngay Ngan" stylename="Bold Italic" filename="instances/NgayNgan-BoldItalic.ufo" postscriptfontname="NgayNgan-BoldItalic" stylemapfamilyname="Ngay Ngan" stylemapstylename="bold italic">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-ExtraBoldItalic" familyname="Ngay Ngan" stylename="ExtraBold Italic" filename="instances/NgayNgan-ExtraBoldItalic.ufo" postscriptfontname="NgayNgan-ExtraBoldItalic" stylemapfamilyname="Ngay Ngan ExtraBold" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-BlackItalic" familyname="Ngay Ngan" stylename="Black Italic" filename="instances/NgayNgan-BlackItalic.ufo" postscriptfontname="NgayNgan-BlackItalic" stylemapfamilyname="Ngay Ngan Black" stylemapstylename="italic">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

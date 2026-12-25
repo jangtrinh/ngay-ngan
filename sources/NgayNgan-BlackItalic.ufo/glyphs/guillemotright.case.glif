@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotright.case" format="2">
+  <advance width="654"/>
+  <outline>
+    <contour>
+      <point x="228" y="183" type="line"/>
+      <point x="358" y="347" type="line"/>
+      <point x="276" y="535" type="line"/>
+      <point x="105" y="535" type="line"/>
+      <point x="176" y="371" type="line"/>
+      <point x="28" y="183" type="line"/>
+    </contour>
+    <contour>
+      <point x="492" y="183" type="line"/>
+      <point x="622" y="347" type="line"/>
+      <point x="540" y="535" type="line"/>
+      <point x="369" y="535" type="line"/>
+      <point x="440" y="371" type="line"/>
+      <point x="292" y="183" type="line"/>
+    </contour>
+  </outline>
+</glyph>

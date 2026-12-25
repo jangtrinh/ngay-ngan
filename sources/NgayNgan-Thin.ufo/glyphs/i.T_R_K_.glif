@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i.TRK" format="2">
+  <advance width="198"/>
+  <outline>
+    <contour>
+      <point x="88" y="0" type="line"/>
+      <point x="110" y="0" type="line"/>
+      <point x="110" y="546" type="line"/>
+      <point x="88" y="546" type="line"/>
+    </contour>
+    <contour>
+      <point x="81" y="668" type="line"/>
+      <point x="117" y="668" type="line"/>
+      <point x="117" y="704" type="line"/>
+      <point x="81" y="704" type="line"/>
+    </contour>
+  </outline>
+</glyph>

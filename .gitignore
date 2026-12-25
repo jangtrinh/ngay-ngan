@@ -1,0 +1,9 @@
+.DS_Store
+env/
+venv/
+*.pyc
+instance_ufos/
+master_ufo/
+sources/instances/
+build.ninja
+.ninja_log

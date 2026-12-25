@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="NgayNgan-Thin.ufo" name="NgayNgan-Thin" familyname="Ngay Ngan" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-ExtraLight.ufo" name="NgayNgan-ExtraLight" familyname="Ngay Ngan" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-Light.ufo" name="NgayNgan-Light" familyname="Ngay Ngan" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-Regular.ufo" name="NgayNgan-Regular" familyname="Ngay Ngan" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-Medium.ufo" name="NgayNgan-Medium" familyname="Ngay Ngan" stylename="Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-SemiBold.ufo" name="NgayNgan-SemiBold" familyname="Ngay Ngan" stylename="SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-Bold.ufo" name="NgayNgan-Bold" familyname="Ngay Ngan" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-ExtraBold.ufo" name="NgayNgan-ExtraBold" familyname="Ngay Ngan" stylename="ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+    <source filename="NgayNgan-Black.ufo" name="NgayNgan-Black" familyname="Ngay Ngan" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="NgayNgan-Thin" familyname="Ngay Ngan" stylename="Thin" filename="instances/NgayNgan-Thin.ufo" postscriptfontname="NgayNgan-Thin" stylemapfamilyname="Ngay Ngan Thin" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-ExtraLight" familyname="Ngay Ngan" stylename="ExtraLight" filename="instances/NgayNgan-ExtraLight.ufo" postscriptfontname="NgayNgan-ExtraLight" stylemapfamilyname="Ngay Ngan ExtraLight" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-Light" familyname="Ngay Ngan" stylename="Light" filename="instances/NgayNgan-Light.ufo" postscriptfontname="NgayNgan-Light" stylemapfamilyname="Ngay Ngan Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-Regular" familyname="Ngay Ngan" stylename="Regular" filename="instances/NgayNgan-Regular.ufo" postscriptfontname="NgayNgan-Regular" stylemapfamilyname="Ngay Ngan" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-Medium" familyname="Ngay Ngan" stylename="Medium" filename="instances/NgayNgan-Medium.ufo" postscriptfontname="NgayNgan-Medium" stylemapfamilyname="Ngay Ngan Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-SemiBold" familyname="Ngay Ngan" stylename="SemiBold" filename="instances/NgayNgan-SemiBold.ufo" postscriptfontname="NgayNgan-SemiBold" stylemapfamilyname="Ngay Ngan SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-Bold" familyname="Ngay Ngan" stylename="Bold" filename="instances/NgayNgan-Bold.ufo" postscriptfontname="NgayNgan-Bold" stylemapfamilyname="Ngay Ngan" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-ExtraBold" familyname="Ngay Ngan" stylename="ExtraBold" filename="instances/NgayNgan-ExtraBold.ufo" postscriptfontname="NgayNgan-ExtraBold" stylemapfamilyname="Ngay Ngan ExtraBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+    <instance name="NgayNgan-Black" familyname="Ngay Ngan" stylename="Black" filename="instances/NgayNgan-Black.ufo" postscriptfontname="NgayNgan-Black" stylemapfamilyname="Ngay Ngan Black" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

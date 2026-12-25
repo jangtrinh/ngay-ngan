@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar.case" format="2">
+  <advance width="260"/>
+  <outline>
+    <contour>
+      <point x="92" y="-109" type="line"/>
+      <point x="168" y="-109" type="line"/>
+      <point x="168" y="827" type="line"/>
+      <point x="92" y="827" type="line"/>
+    </contour>
+  </outline>
+</glyph>

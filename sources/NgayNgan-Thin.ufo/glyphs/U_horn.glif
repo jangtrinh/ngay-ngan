@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhorn" format="2">
+  <advance width="722"/>
+  <unicode hex="01AF"/>
+  <anchor x="349" y="766" name="top"/>
+  <anchor x="349" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="116" y="718" type="line"/>
+      <point x="93" y="718" type="line"/>
+      <point x="93" y="160" type="line" smooth="yes"/>
+      <point x="93" y="64"/>
+      <point x="157" y="0"/>
+      <point x="253" y="0" type="curve" smooth="yes"/>
+      <point x="445" y="0" type="line" smooth="yes"/>
+      <point x="541" y="0"/>
+      <point x="605" y="64"/>
+      <point x="605" y="160" type="curve" smooth="yes"/>
+      <point x="605" y="698" type="line"/>
+      <point x="602" y="698" type="line"/>
+      <point x="602" y="718" type="line"/>
+      <point x="582" y="718" type="line"/>
+      <point x="582" y="159" type="line" smooth="yes"/>
+      <point x="582" y="76"/>
+      <point x="527" y="21"/>
+      <point x="444" y="21" type="curve" smooth="yes"/>
+      <point x="254" y="21" type="line" smooth="yes"/>
+      <point x="171" y="21"/>
+      <point x="116" y="76"/>
+      <point x="116" y="159" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="594" y="718" type="curve"/>
+      <point x="595" y="698" type="line"/>
+      <point x="630" y="700"/>
+      <point x="658" y="707"/>
+      <point x="676" y="719" type="curve" smooth="yes"/>
+      <point x="696" y="733"/>
+      <point x="706" y="751"/>
+      <point x="702" y="778" type="curve"/>
+      <point x="682" y="778" type="line"/>
+      <point x="685" y="760"/>
+      <point x="679" y="746"/>
+      <point x="665" y="736" type="curve" smooth="yes"/>
+      <point x="650" y="726"/>
+      <point x="627" y="720"/>
+    </contour>
+  </outline>
+</glyph>

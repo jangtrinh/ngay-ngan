@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="oslashacute" format="2">
+  <advance width="584"/>
+  <unicode hex="01FF"/>
+  <anchor x="292" y="734" name="top"/>
+  <anchor x="292" y="-44" name="bottom"/>
+  <outline>
+    <component base="oslash"/>
+    <component base="acutecomb" xOffset="583"/>
+  </outline>
+</glyph>

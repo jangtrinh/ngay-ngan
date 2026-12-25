@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part01" format="2">
+  <outline>
+    <contour>
+      <point x="372" y="859" type="curve"/>
+      <point x="404" y="855" type="line"/>
+      <point x="412" y="879"/>
+      <point x="430" y="890"/>
+      <point x="452" y="890" type="curve" smooth="yes"/>
+      <point x="484" y="890"/>
+      <point x="505" y="876"/>
+      <point x="501" y="857" type="curve"/>
+      <point x="496" y="825"/>
+      <point x="437" y="831"/>
+      <point x="426" y="768" type="curve"/>
+      <point x="460" y="768" type="line"/>
+      <point x="469" y="818"/>
+      <point x="529" y="813"/>
+      <point x="537" y="858" type="curve" smooth="yes"/>
+      <point x="543" y="893"/>
+      <point x="506" y="919"/>
+      <point x="452" y="919" type="curve" smooth="yes"/>
+      <point x="415" y="919"/>
+      <point x="384" y="898"/>
+    </contour>
+  </outline>
+</glyph>

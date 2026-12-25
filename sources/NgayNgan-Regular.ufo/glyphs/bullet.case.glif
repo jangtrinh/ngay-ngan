@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet.case" format="2">
+  <advance width="324"/>
+  <outline>
+    <contour>
+      <point x="70" y="267" type="line"/>
+      <point x="254" y="267" type="line"/>
+      <point x="254" y="451" type="line"/>
+      <point x="70" y="451" type="line"/>
+    </contour>
+  </outline>
+</glyph>

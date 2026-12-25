@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<title>Ngay Ngan: pictures for the README</title>
+<!-- Open pictures.html?1, ?2 or ?3 at 760 by 506 and take a picture. Build the fonts first. -->
+<style>
+@font-face { font-family: "Ngay Ngan"; src: url("../fonts/variable/NgayNgan[wght].ttf"); font-weight: 100 900; font-style: normal }
+@font-face { font-family: "Ngay Ngan"; src: url("../fonts/variable/NgayNgan-Italic[wght].ttf"); font-weight: 100 900; font-style: italic }
+* { box-sizing: border-box; margin: 0 }
+body { font-family: "Ngay Ngan"; color: #141414; background: #fff }
+section { width: 760px; height: 506px; overflow: hidden; position: relative; display: none }
+section:target, section.on { display: block }
+.word { position: absolute; left: 34px; top: 22px; font-size: 134px; font-weight: 700; line-height: 1.3; white-space: nowrap }
+.row { position: absolute; left: 40px; right: 40px; display: flex; justify-content: space-between; align-items: baseline }
+.row span { font-size: 88px; line-height: 1.3 }
+.line { position: absolute; left: 40px; right: 40px; white-space: nowrap }
+.text { position: absolute; left: 40px; right: 40px; top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 36px }
+.text h2 { font-size: 34px; font-weight: 600; line-height: 1.3; margin-bottom: 14px }
+.text p { font-size: 17.5px; line-height: 1.62 }
+</style>
+<section id="1">
+  <div class="word">ngay ngắn</div>
+  <div class="row" style="top: 226px"><span style="font-weight:100">ẫ</span><span style="font-weight:200">ẫ</span><span style="font-weight:300">ẫ</span><span style="font-weight:400">ẫ</span><span style="font-weight:500">ẫ</span><span style="font-weight:600">ẫ</span><span style="font-weight:700">ẫ</span><span style="font-weight:800">ẫ</span><span style="font-weight:900">ẫ</span></div>
+  <div class="row" style="top: 348px; font-style: italic"><span style="font-weight:100">ế</span><span style="font-weight:200">ế</span><span style="font-weight:300">ế</span><span style="font-weight:400">ế</span><span style="font-weight:500">ế</span><span style="font-weight:600">ế</span><span style="font-weight:700">ế</span><span style="font-weight:800">ế</span><span style="font-weight:900">ế</span></div>
+</section>
+<section id="2">
+  <div class="line" style="top: 22px; font-size: 98px; line-height: 1.3; font-weight: 400">Nguyễn Đường</div>
+  <div class="line" style="top: 158px; font-size: 118px; line-height: 1.3; font-weight: 800">Vĩnh Tuyền</div>
+  <div class="line" style="top: 320px; font-size: 124px; line-height: 1.3; font-weight: 300; font-style: italic">ngẩng đầu,</div>
+</section>
+<section id="3">
+  <div class="text">
+    <div><h2>Buổi sáng ở xưởng</h2><p>Mười bảy cái hộp, vài khuôn gỗ, một ấm nước mãi chưa sôi. Người thợ già nghiêng đầu nghe tiếng máy chạy, rồi chỉnh lại con ốc cuối cùng. Giá mỗi chiếc 1.284.000 đ, giao trước ngày 27 tháng 9. <i>Ai cũng gật: ngay ngắn rồi.</i></p></div>
+    <div><h2>Morning at the shop</h2><p>Seventeen boxes, a few wooden molds, a kettle that would not boil. The old maker bent his head to hear the machine run, then turned the last screw. Each one costs 1,284,000 đ and ships before 27 September. <i>Everyone nodded: that is neat.</i></p></div>
+  </div>
+  <div class="line" style="top: 372px; font-size: 68px; line-height: 1.3; font-weight: 200">0123456789 &amp; ½ “ẵ”</div>
+</section>
+<script>const n = (location.search.slice(1) || '1'); document.getElementById(n).classList.add('on')</script>
+</html>

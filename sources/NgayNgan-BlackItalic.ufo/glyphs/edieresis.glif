@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="edieresis" format="2">
+  <advance width="590"/>
+  <unicode hex="00EB"/>
+  <anchor x="390" y="778" name="top"/>
+  <anchor x="253" y="0" name="bottom"/>
+  <outline>
+    <component base="e"/>
+    <component base="uni0308" xOffset="561"/>
+  </outline>
+</glyph>

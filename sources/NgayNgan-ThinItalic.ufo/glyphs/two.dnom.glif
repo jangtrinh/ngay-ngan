@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.dnom" format="2">
+  <advance width="305"/>
+  <outline>
+    <contour>
+      <point x="58" y="410" type="line"/>
+      <point x="193" y="410" type="line" smooth="yes"/>
+      <point x="241" y="410"/>
+      <point x="272" y="375"/>
+      <point x="264" y="328" type="curve" smooth="yes"/>
+      <point x="257" y="292"/>
+      <point x="232" y="247"/>
+      <point x="205" y="224" type="curve" smooth="yes"/>
+      <point x="-19" y="23" type="line"/>
+      <point x="-23" y="0" type="line"/>
+      <point x="232" y="0" type="line"/>
+      <point x="236" y="20" type="line"/>
+      <point x="11" y="20" type="line"/>
+      <point x="214" y="202" type="line" smooth="yes"/>
+      <point x="248" y="231"/>
+      <point x="279" y="287"/>
+      <point x="287" y="331" type="curve" smooth="yes"/>
+      <point x="297" y="388"/>
+      <point x="258" y="430"/>
+      <point x="197" y="430" type="curve" smooth="yes"/>
+      <point x="61" y="430" type="line"/>
+    </contour>
+  </outline>
+</glyph>

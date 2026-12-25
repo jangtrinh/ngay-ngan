@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="_part09" format="2">
+  <outline>
+    <contour>
+      <point x="315" y="610" type="line"/>
+      <point x="341" y="736" type="line"/>
+      <point x="269" y="736" type="line"/>
+      <point x="237" y="610" type="line"/>
+    </contour>
+  </outline>
+</glyph>

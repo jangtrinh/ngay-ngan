@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="two.numr" format="2">
+  <advance width="324"/>
+  <outline>
+    <contour>
+      <point x="31" y="671" type="line"/>
+      <point x="193" y="671" type="line" smooth="yes"/>
+      <point x="224" y="671"/>
+      <point x="245" y="651"/>
+      <point x="245" y="620" type="curve" smooth="yes"/>
+      <point x="245" y="618" type="line" smooth="yes"/>
+      <point x="245" y="585"/>
+      <point x="226" y="540"/>
+      <point x="203" y="517" type="curve" smooth="yes"/>
+      <point x="23" y="337" type="line"/>
+      <point x="23" y="288" type="line"/>
+      <point x="301" y="288" type="line"/>
+      <point x="301" y="335" type="line"/>
+      <point x="89" y="335" type="line"/>
+      <point x="234" y="480" type="line" smooth="yes"/>
+      <point x="269" y="515"/>
+      <point x="297" y="583"/>
+      <point x="297" y="633" type="curve" smooth="yes"/>
+      <point x="297" y="634" type="line" smooth="yes"/>
+      <point x="297" y="684"/>
+      <point x="261" y="718"/>
+      <point x="208" y="718" type="curve" smooth="yes"/>
+      <point x="31" y="718" type="line"/>
+    </contour>
+  </outline>
+</glyph>

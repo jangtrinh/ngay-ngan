@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb" format="2">
+  <unicode hex="0300"/>
+  <anchor x="-212" y="546" name="_top"/>
+  <anchor x="-177" y="741" name="top"/>
+  <outline>
+    <contour>
+      <point x="-90" y="610" type="line"/>
+      <point x="-142" y="741" type="line"/>
+      <point x="-290" y="741" type="line"/>
+      <point x="-210" y="610" type="line"/>
+    </contour>
+  </outline>
+</glyph>

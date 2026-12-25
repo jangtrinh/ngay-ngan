@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0302" format="2">
+  <unicode hex="0302"/>
+  <anchor x="-212" y="546" name="_top"/>
+  <anchor x="-179" y="732" name="top"/>
+  <outline>
+    <contour>
+      <point x="-326" y="610" type="line"/>
+      <point x="-275" y="610" type="line"/>
+      <point x="-182" y="703" type="line"/>
+      <point x="-122" y="610" type="line"/>
+      <point x="-79" y="610" type="line"/>
+      <point x="-158" y="732" type="line"/>
+      <point x="-204" y="732" type="line"/>
+    </contour>
+  </outline>
+</glyph>

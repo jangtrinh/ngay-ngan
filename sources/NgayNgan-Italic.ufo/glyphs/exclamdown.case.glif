@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclamdown.case" format="2">
+  <advance width="252"/>
+  <outline>
+    <contour>
+      <point x="129" y="0" type="line"/>
+      <point x="211" y="522" type="line"/>
+      <point x="128" y="522" type="line"/>
+      <point x="26" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="259" y="718" type="line"/>
+      <point x="150" y="718" type="line"/>
+      <point x="131" y="610" type="line"/>
+      <point x="240" y="610" type="line"/>
+    </contour>
+  </outline>
+</glyph>

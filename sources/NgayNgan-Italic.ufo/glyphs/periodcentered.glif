@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered" format="2">
+  <advance width="232"/>
+  <unicode hex="00B7"/>
+  <outline>
+    <contour>
+      <point x="52" y="219" type="line"/>
+      <point x="161" y="219" type="line"/>
+      <point x="180" y="327" type="line"/>
+      <point x="71" y="327" type="line"/>
+    </contour>
+  </outline>
+</glyph>

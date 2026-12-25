@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ascender</key>
+	<integer>1090</integer>
+	<key>capHeight</key>
+	<integer>718</integer>
+	<key>copyright</key>
+	<string>Copyright 2026 The Ngay Ngan Project Authors (https://github.com/jangtrinh/ngay-ngan)</string>
+	<key>descender</key>
+	<integer>-260</integer>
+	<key>familyName</key>
+	<string>Ngay Ngan</string>
+	<key>italicAngle</key>
+	<integer>-10</integer>
+	<key>openTypeHheaAscender</key>
+	<integer>1090</integer>
+	<key>openTypeHheaCaretOffset</key>
+	<integer>-48</integer>
+	<key>openTypeHheaCaretSlopeRise</key>
+	<integer>1000</integer>
+	<key>openTypeHheaCaretSlopeRun</key>
+	<integer>176</integer>
+	<key>openTypeHheaDescender</key>
+	<integer>-260</integer>
+	<key>openTypeHheaLineGap</key>
+	<integer>0</integer>
+	<key>openTypeNameDesigner</key>
+	<string>JANG</string>
+	<key>openTypeNameLicense</key>
+	<string>SIL Open Font License, Version 1.1</string>
+	<key>openTypeNameLicenseURL</key>
+	<string>https://openfontlicense.org</string>
+	<key>openTypeNameManufacturer</key>
+	<string>JANG</string>
+	<key>openTypeOS2Selection</key>
+	<array>
+		<integer>7</integer>
+	</array>
+	<key>openTypeOS2StrikeoutPosition</key>
+	<integer>308</integer>
+	<key>openTypeOS2StrikeoutSize</key>
+	<integer>70</integer>
+	<key>openTypeOS2Type</key>
+	<array/>
+	<key>openTypeOS2TypoAscender</key>
+	<integer>1090</integer>
+	<key>openTypeOS2TypoDescender</key>
+	<integer>-260</integer>
+	<key>openTypeOS2TypoLineGap</key>
+	<integer>0</integer>
+	<key>openTypeOS2VendorID</key>
+	<string>JANG</string>
+	<key>openTypeOS2WeightClass</key>
+	<integer>800</integer>
+	<key>openTypeOS2WinAscent</key>
+	<integer>1170</integer>
+	<key>openTypeOS2WinDescent</key>
+	<integer>290</integer>
+	<key>postscriptUnderlinePosition</key>
+	<integer>-125</integer>
+	<key>postscriptUnderlineThickness</key>
+	<integer>70</integer>
+	<key>styleMapFamilyName</key>
+	<string>Ngay Ngan ExtraBold</string>
+	<key>styleMapStyleName</key>
+	<string>italic</string>
+	<key>styleName</key>
+	<string>ExtraBold Italic</string>
+	<key>unitsPerEm</key>
+	<integer>1000</integer>
+	<key>versionMajor</key>
+	<integer>1</integer>
+	<key>versionMinor</key>
+	<integer>200</integer>
+	<key>xHeight</key>
+	<integer>546</integer>
+</dict>
+</plist>

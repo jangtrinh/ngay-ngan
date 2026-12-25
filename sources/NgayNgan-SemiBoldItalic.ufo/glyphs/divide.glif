@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="560"/>
+  <unicode hex="00F7"/>
+  <outline>
+    <contour>
+      <point x="75" y="309" type="line"/>
+      <point x="515" y="309" type="line"/>
+      <point x="515" y="409" type="line"/>
+      <point x="75" y="409" type="line"/>
+    </contour>
+    <contour>
+      <point x="235" y="465" type="line"/>
+      <point x="355" y="465" type="line"/>
+      <point x="355" y="585" type="line"/>
+      <point x="235" y="585" type="line"/>
+    </contour>
+    <contour>
+      <point x="235" y="133" type="line"/>
+      <point x="355" y="133" type="line"/>
+      <point x="355" y="253" type="line"/>
+      <point x="235" y="253" type="line"/>
+    </contour>
+  </outline>
+</glyph>

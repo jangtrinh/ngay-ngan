@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ellipsis" format="2">
+  <advance width="564"/>
+  <unicode hex="2026"/>
+  <outline>
+    <contour>
+      <point x="11" y="0" type="line"/>
+      <point x="72" y="0" type="line"/>
+      <point x="83" y="60" type="line"/>
+      <point x="22" y="60" type="line"/>
+    </contour>
+    <contour>
+      <point x="204" y="0" type="line"/>
+      <point x="264" y="0" type="line"/>
+      <point x="275" y="60" type="line"/>
+      <point x="214" y="60" type="line"/>
+    </contour>
+    <contour>
+      <point x="396" y="0" type="line"/>
+      <point x="457" y="0" type="line"/>
+      <point x="467" y="60" type="line"/>
+      <point x="406" y="60" type="line"/>
+    </contour>
+  </outline>
+</glyph>

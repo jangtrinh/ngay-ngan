@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sacute" format="2">
+  <advance width="597"/>
+  <unicode hex="015A"/>
+  <anchor x="297" y="875" name="top"/>
+  <anchor x="297" y="0" name="bottom"/>
+  <outline>
+    <component base="S"/>
+    <component base="acutecomb" xOffset="586" yOffset="158"/>
+  </outline>
+</glyph>
