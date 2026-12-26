@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni20B8" format="2">
-  <advance width="640"/>
+  <advance width="680"/>
   <unicode hex="20B8"/>
   <outline>
     <contour>
-      <point x="50" y="626" type="line"/>
-      <point x="590" y="626" type="line"/>
-      <point x="590" y="718" type="line"/>
-      <point x="50" y="718" type="line"/>
+      <point x="70.0" y="626" type="line"/>
+      <point x="610.0" y="626" type="line"/>
+      <point x="610.0" y="718" type="line"/>
+      <point x="70.0" y="718" type="line"/>
     </contour>
     <contour>
-      <point x="50" y="466" type="line"/>
-      <point x="220" y="466" type="line"/>
-      <point x="220" y="0" type="line"/>
-      <point x="420" y="0" type="line"/>
-      <point x="420" y="466" type="line"/>
-      <point x="590" y="466" type="line"/>
-      <point x="590" y="558" type="line"/>
-      <point x="50" y="558" type="line"/>
+      <point x="70.0" y="466" type="line"/>
+      <point x="240.0" y="466" type="line"/>
+      <point x="240.0" y="0" type="line"/>
+      <point x="440.0" y="0" type="line"/>
+      <point x="440.0" y="466" type="line"/>
+      <point x="610.0" y="466" type="line"/>
+      <point x="610.0" y="558" type="line"/>
+      <point x="70.0" y="558" type="line"/>
     </contour>
   </outline>
 </glyph>

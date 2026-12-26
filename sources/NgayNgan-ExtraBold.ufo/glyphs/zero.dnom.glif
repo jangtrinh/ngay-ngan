@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zero.dnom" format="2">
-  <advance width="388"/>
+  <advance width="412"/>
   <outline>
     <contour>
       <point x="113" y="0" type="curve" smooth="yes"/>
-      <point x="275" y="0" type="line" smooth="yes"/>
-      <point x="330" y="0"/>
-      <point x="367" y="37"/>
-      <point x="367" y="92" type="curve" smooth="yes"/>
-      <point x="367" y="338" type="line" smooth="yes"/>
-      <point x="367" y="393"/>
-      <point x="330" y="430"/>
-      <point x="275" y="430" type="curve" smooth="yes"/>
+      <point x="299" y="0" type="line" smooth="yes"/>
+      <point x="354" y="0"/>
+      <point x="391" y="37"/>
+      <point x="391" y="92" type="curve" smooth="yes"/>
+      <point x="391" y="338" type="line" smooth="yes"/>
+      <point x="391" y="393"/>
+      <point x="354" y="430"/>
+      <point x="299" y="430" type="curve" smooth="yes"/>
       <point x="113" y="430" type="line" smooth="yes"/>
       <point x="58" y="430"/>
       <point x="21" y="393"/>
@@ -21,7 +21,7 @@
       <point x="58" y="0"/>
     </contour>
     <contour>
-      <point x="233" y="93" type="curve" smooth="yes"/>
+      <point x="257" y="93" type="curve" smooth="yes"/>
       <point x="155" y="93" type="line" smooth="yes"/>
       <point x="145" y="93"/>
       <point x="139" y="100"/>
@@ -30,13 +30,13 @@
       <point x="139" y="330"/>
       <point x="145" y="337"/>
       <point x="155" y="337" type="curve" smooth="yes"/>
-      <point x="233" y="337" type="line" smooth="yes"/>
-      <point x="243" y="337"/>
-      <point x="249" y="330"/>
-      <point x="249" y="321" type="curve" smooth="yes"/>
-      <point x="249" y="109" type="line" smooth="yes"/>
-      <point x="249" y="100"/>
-      <point x="243" y="93"/>
+      <point x="257" y="337" type="line" smooth="yes"/>
+      <point x="267" y="337"/>
+      <point x="273" y="330"/>
+      <point x="273" y="321" type="curve" smooth="yes"/>
+      <point x="273" y="109" type="line" smooth="yes"/>
+      <point x="273" y="100"/>
+      <point x="267" y="93"/>
     </contour>
   </outline>
 </glyph>

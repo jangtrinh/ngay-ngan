@@ -15,7 +15,7 @@ Most typefaces add Vietnamese at the end, when the letters are finished and the 
 ## What is in it
 
 - One axis, weight, from 100 to 900, upright and italic. The italic leans 10 degrees and keeps the widths of the upright.
-- 683 characters: Vietnamese, and the Latin alphabets of Europe and Turkey (Google Fonts Latin Core).
+- 687 characters: Vietnamese, and the Latin alphabets of Europe and Turkey (Google Fonts Latin Core).
 - Fractions, superiors and inferiors, a slashed zero, forms for capitals, local forms for Romanian, Moldavian, Catalan and Turkish.
 
 ## Build the fonts
@@ -31,6 +31,8 @@ gftools builder sources/config.yaml
 
 The fonts appear in `fonts/`.
 
+When you change the sources, delete `sources/instance_ufos` before you build again. The builder reuses it, and the static fonts then keep the old drawings.
+
 ## Sources
 
 The UFO files in `sources/` are the sources of this typeface. Every change is made in them: nine drawings for the upright, nine for the italic. Accented letters are built from a letter and its marks, and the marks sit on anchors.
@@ -45,6 +47,12 @@ Ngay Ngan was made with an AI tool. JANG set the goal, chose the direction, and 
 - The fonts have been tested on macOS. They have not been tested on Windows or in print yet.
 
 ## Changelog
+
+**December 2026. Version 1.300**
+- 0, 3, 5, 6, 8, 9 and B are a little wider and more open. The other figures and the signs for money take the same new width, so text set with figures runs slightly longer.
+- The horn of ơ and ư is drawn again: narrower from weight 600 up, and bent the same way on ư as on ơ in the light weights.
+- Superior, inferior and fraction figures follow the new figures.
+- New: superior and inferior plus and minus (10⁻⁶, m·s⁻¹, Na⁺), also through the sups, subs and sinf features.
 
 **December 2026. Version 1.200**
 - First version built from UFO sources in this repository.

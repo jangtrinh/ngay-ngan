@@ -2,20 +2,20 @@
 <glyph name="_part07" format="2">
   <outline>
     <contour>
-      <point x="603" y="696" type="curve"/>
-      <point x="619" y="596" type="line"/>
-      <point x="664" y="603"/>
-      <point x="701" y="626"/>
-      <point x="725" y="672" type="curve" smooth="yes"/>
-      <point x="743" y="708"/>
-      <point x="755" y="757"/>
-      <point x="752" y="827" type="curve"/>
-      <point x="641" y="827" type="line"/>
-      <point x="643" y="770"/>
-      <point x="638" y="738"/>
-      <point x="629" y="720" type="curve" smooth="yes"/>
-      <point x="621" y="702"/>
-      <point x="611" y="698"/>
+      <point x="618" y="683" type="curve"/>
+      <point x="634" y="611" type="line"/>
+      <point x="676" y="615"/>
+      <point x="708" y="634"/>
+      <point x="728" y="674" type="curve" smooth="yes"/>
+      <point x="744" y="708"/>
+      <point x="752" y="758"/>
+      <point x="750" y="827" type="curve"/>
+      <point x="647" y="827" type="line"/>
+      <point x="648" y="777"/>
+      <point x="646" y="746"/>
+      <point x="638" y="722" type="curve" smooth="yes"/>
+      <point x="633" y="702"/>
+      <point x="626" y="692"/>
     </contour>
   </outline>
 </glyph>

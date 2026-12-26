@@ -1,33 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni2075" format="2">
-  <advance width="368"/>
+  <advance width="382"/>
   <unicode hex="2075"/>
   <outline>
     <contour>
       <point x="62" y="718" type="line"/>
       <point x="62" y="508" type="line"/>
-      <point x="221" y="508" type="line" smooth="yes"/>
-      <point x="250" y="508"/>
-      <point x="269" y="489"/>
-      <point x="269" y="459" type="curve" smooth="yes"/>
-      <point x="269" y="383" type="line" smooth="yes"/>
-      <point x="269" y="354"/>
-      <point x="250" y="335"/>
-      <point x="221" y="335" type="curve" smooth="yes"/>
+      <point x="235" y="508" type="line" smooth="yes"/>
+      <point x="264" y="508"/>
+      <point x="283" y="489"/>
+      <point x="283" y="459" type="curve" smooth="yes"/>
+      <point x="283" y="383" type="line" smooth="yes"/>
+      <point x="283" y="354"/>
+      <point x="264" y="335"/>
+      <point x="235" y="335" type="curve" smooth="yes"/>
       <point x="46" y="335" type="line"/>
       <point x="46" y="288" type="line"/>
-      <point x="230" y="288" type="line" smooth="yes"/>
-      <point x="285" y="288"/>
-      <point x="322" y="325"/>
-      <point x="322" y="380" type="curve" smooth="yes"/>
-      <point x="322" y="463" type="line" smooth="yes"/>
-      <point x="322" y="518"/>
-      <point x="285" y="555"/>
-      <point x="230" y="555" type="curve" smooth="yes"/>
+      <point x="244" y="288" type="line" smooth="yes"/>
+      <point x="299" y="288"/>
+      <point x="336" y="325"/>
+      <point x="336" y="380" type="curve" smooth="yes"/>
+      <point x="336" y="463" type="line" smooth="yes"/>
+      <point x="336" y="518"/>
+      <point x="299" y="555"/>
+      <point x="244" y="555" type="curve" smooth="yes"/>
       <point x="115" y="555" type="line"/>
       <point x="115" y="671" type="line"/>
-      <point x="310" y="671" type="line"/>
-      <point x="310" y="718" type="line"/>
+      <point x="324" y="671" type="line"/>
+      <point x="324" y="718" type="line"/>
     </contour>
   </outline>
 </glyph>

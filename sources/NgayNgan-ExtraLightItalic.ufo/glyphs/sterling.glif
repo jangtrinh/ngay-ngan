@@ -1,31 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="sterling" format="2">
-  <advance width="564"/>
+  <advance width="604"/>
   <unicode hex="00A3"/>
   <outline>
     <contour>
-      <point x="23" y="0" type="line"/>
-      <point x="445" y="0" type="line"/>
-      <point x="452" y="41" type="line"/>
-      <point x="161" y="41" type="line"/>
-      <point x="257" y="587" type="line" smooth="yes"/>
-      <point x="267" y="643"/>
-      <point x="307" y="677"/>
-      <point x="364" y="677" type="curve" smooth="yes"/>
-      <point x="550" y="677" type="line"/>
-      <point x="557" y="718" type="line"/>
-      <point x="359" y="718" type="line" smooth="yes"/>
-      <point x="280" y="718"/>
-      <point x="225" y="672"/>
-      <point x="211" y="594" type="curve" smooth="yes"/>
-      <point x="114" y="41" type="line"/>
-      <point x="30" y="41" type="line"/>
+      <point x="43.0" y="0" type="line"/>
+      <point x="465.0" y="0" type="line"/>
+      <point x="472.0" y="41" type="line"/>
+      <point x="181.0" y="41" type="line"/>
+      <point x="277.0" y="587" type="line" smooth="yes"/>
+      <point x="287.0" y="643"/>
+      <point x="327.0" y="677"/>
+      <point x="384.0" y="677" type="curve" smooth="yes"/>
+      <point x="570.0" y="677" type="line"/>
+      <point x="577.0" y="718" type="line"/>
+      <point x="379.0" y="718" type="line" smooth="yes"/>
+      <point x="300.0" y="718"/>
+      <point x="245.0" y="672"/>
+      <point x="231.0" y="594" type="curve" smooth="yes"/>
+      <point x="134.0" y="41" type="line"/>
+      <point x="50.0" y="41" type="line"/>
     </contour>
     <contour>
-      <point x="79" y="319" type="line"/>
-      <point x="389" y="319" type="line"/>
-      <point x="395" y="354" type="line"/>
-      <point x="85" y="354" type="line"/>
+      <point x="99.0" y="319" type="line"/>
+      <point x="409.0" y="319" type="line"/>
+      <point x="415.0" y="354" type="line"/>
+      <point x="105.0" y="354" type="line"/>
     </contour>
   </outline>
 </glyph>

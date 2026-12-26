@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="eight.dnom" format="2">
-  <advance width="348"/>
+  <advance width="372"/>
   <outline>
     <contour>
       <point x="109" y="430" type="line" smooth="yes"/>
@@ -10,32 +10,32 @@
       <point x="33" y="276" type="line" smooth="yes"/>
       <point x="33" y="258"/>
       <point x="37" y="242"/>
-      <point x="44" y="228" type="curve"/>
-      <point x="29" y="213"/>
+      <point x="62" y="228" type="curve"/>
+      <point x="38" y="213"/>
       <point x="21" y="190"/>
       <point x="21" y="164" type="curve" smooth="yes"/>
       <point x="21" y="76" type="line" smooth="yes"/>
       <point x="21" y="30"/>
       <point x="51" y="0"/>
       <point x="97" y="0" type="curve" smooth="yes"/>
-      <point x="251" y="0" type="line" smooth="yes"/>
-      <point x="297" y="0"/>
-      <point x="327" y="30"/>
-      <point x="327" y="76" type="curve" smooth="yes"/>
-      <point x="327" y="164" type="line" smooth="yes"/>
-      <point x="327" y="190"/>
-      <point x="319" y="213"/>
-      <point x="304" y="228" type="curve"/>
-      <point x="311" y="242"/>
-      <point x="315" y="258"/>
-      <point x="315" y="276" type="curve" smooth="yes"/>
-      <point x="315" y="354" type="line" smooth="yes"/>
-      <point x="315" y="400"/>
-      <point x="285" y="430"/>
-      <point x="239" y="430" type="curve" smooth="yes"/>
+      <point x="275" y="0" type="line" smooth="yes"/>
+      <point x="320" y="0"/>
+      <point x="351" y="30"/>
+      <point x="351" y="76" type="curve" smooth="yes"/>
+      <point x="351" y="164" type="line" smooth="yes"/>
+      <point x="351" y="190"/>
+      <point x="334" y="213"/>
+      <point x="310" y="228" type="curve"/>
+      <point x="335" y="242"/>
+      <point x="339" y="258"/>
+      <point x="339" y="276" type="curve" smooth="yes"/>
+      <point x="339" y="354" type="line" smooth="yes"/>
+      <point x="339" y="400"/>
+      <point x="308" y="430"/>
+      <point x="263" y="430" type="curve" smooth="yes"/>
     </contour>
     <contour>
-      <point x="209" y="258" type="curve" smooth="yes"/>
+      <point x="233" y="258" type="curve" smooth="yes"/>
       <point x="139" y="258" type="line" smooth="yes"/>
       <point x="129" y="258"/>
       <point x="123" y="264"/>
@@ -44,16 +44,16 @@
       <point x="123" y="350"/>
       <point x="129" y="356"/>
       <point x="139" y="356" type="curve" smooth="yes"/>
-      <point x="209" y="356" type="line" smooth="yes"/>
-      <point x="219" y="356"/>
-      <point x="225" y="350"/>
-      <point x="225" y="340" type="curve" smooth="yes"/>
-      <point x="225" y="274" type="line" smooth="yes"/>
-      <point x="225" y="264"/>
-      <point x="219" y="258"/>
+      <point x="233" y="356" type="line" smooth="yes"/>
+      <point x="243" y="356"/>
+      <point x="249" y="350"/>
+      <point x="249" y="340" type="curve" smooth="yes"/>
+      <point x="249" y="274" type="line" smooth="yes"/>
+      <point x="249" y="264"/>
+      <point x="243" y="258"/>
     </contour>
     <contour>
-      <point x="221" y="74" type="curve" smooth="yes"/>
+      <point x="245" y="74" type="curve" smooth="yes"/>
       <point x="127" y="74" type="line" smooth="yes"/>
       <point x="117" y="74"/>
       <point x="111" y="80"/>
@@ -62,13 +62,13 @@
       <point x="111" y="176"/>
       <point x="117" y="182"/>
       <point x="127" y="182" type="curve" smooth="yes"/>
-      <point x="221" y="182" type="line" smooth="yes"/>
-      <point x="231" y="182"/>
-      <point x="237" y="176"/>
-      <point x="237" y="166" type="curve" smooth="yes"/>
-      <point x="237" y="90" type="line" smooth="yes"/>
-      <point x="237" y="80"/>
-      <point x="231" y="74"/>
+      <point x="245" y="182" type="line" smooth="yes"/>
+      <point x="255" y="182"/>
+      <point x="261" y="176"/>
+      <point x="261" y="166" type="curve" smooth="yes"/>
+      <point x="261" y="90" type="line" smooth="yes"/>
+      <point x="261" y="80"/>
+      <point x="255" y="74"/>
     </contour>
   </outline>
 </glyph>

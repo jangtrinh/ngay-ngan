@@ -60,9 +60,9 @@ feature frac {
   lookup bar { sub [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr] slash' lookup to_bar @fig; } bar;
   lookup under { sub [fraction zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom] @fig' lookup to_dnom; } under;
 } frac;
-feature sups { sub @fig by [uni2070 uni00B9 uni00B2 uni00B3 uni2074 uni2075 uni2076 uni2077 uni2078 uni2079]; } sups;
-feature subs { sub @fig by [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089]; } subs;
-feature sinf { sub @fig by [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089]; } sinf;
+feature sups { sub @fig by [uni2070 uni00B9 uni00B2 uni00B3 uni2074 uni2075 uni2076 uni2077 uni2078 uni2079]; sub plus by uni207A; sub minus by uni207B; } sups;
+feature subs { sub @fig by [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089]; sub plus by uni208A; sub minus by uni208B; } subs;
+feature sinf { sub @fig by [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089]; sub plus by uni208A; sub minus by uni208B; } sinf;
 feature ordn { sub @fig [a A]' by ordfeminine; sub @fig [o O]' by ordmasculine; } ordn;
 feature case { sub [parenleft parenright bracketleft bracketright braceleft braceright guillemotleft guillemotright guilsinglleft guilsinglright colon periodcentered bullet at emdash exclamdown questiondown slash backslash bar hyphen endash] by [parenleft.case parenright.case bracketleft.case bracketright.case braceleft.case braceright.case guillemotleft.case guillemotright.case guilsinglleft.case guilsinglright.case colon.case periodcentered.case bullet.case at.case emdash.case exclamdown.case questiondown.case slash.case backslash.case bar.case hyphen.case endash.case]; } case;
 lookup raise {
